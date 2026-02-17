@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="myTV - Live Sports Streaming" />
+    <title>myTV — Live Sports</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-brand">
+        <span class="brand-my">my</span><span class="brand-tv">TV</span>
+      </div>
+      <div class="header-tagline">LIVE SPORTS</div>
+    </header>
+
+    <main class="main">
+      <section class="player-section">
+        <div class="player-wrapper">
+          <div class="player-shell" id="playerShell">
+            <div class="player-placeholder" id="playerPlaceholder">
+              <div class="placeholder-icon">&#9654;</div>
+              <p class="placeholder-text">Select a channel to begin</p>
+            </div>
+            <div class="spinner-wrap" id="spinnerWrap" aria-hidden="true">
+              <div class="spinner"></div>
+            </div>
+            <div
+              id="iframeBlocker"
+              class="iframe-blocker"
+              aria-hidden="true"
+            ></div>
+          </div>
+          <div class="player-controls">
+            <span class="now-playing" id="nowPlaying"
+              >— No channel selected —</span
+            >
+            <button
+              class="fullscreen-btn"
+              id="fullscreenBtn"
+              aria-label="Toggle fullscreen"
+              title="Fullscreen"
+            >
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 16 16"
+                fill="currentColor"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M1 1h4v1.5H2.5V4H1V1zm10 0h4v3h-1.5V2.5H11V1zM1 12h1.5v1.5H4V15H1v-3zm11.5 1.5V12H14v3h-3v-1.5h1.5z"
+                />
+              </svg>
+              <span>Fullscreen</span>
+            </button>
+            <button
+              class="interaction-toggle"
+              id="interactionToggle"
+              aria-pressed="false"
+              title="Enable player interactions"
+            >
+              Enable interaction
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <aside class="sidebar" aria-label="Channel list">
+        <div class="sidebar-header">CHANNELS</div>
+        <ul class="channel-list" id="channelList" role="list"></ul>
+      </aside>
+    </main>
+    <footer>
+      <div>
+        <p>myTV — Live Sports Streaming</p>
+        <p>&copy; 2026 myTV. All rights reserved | AsankaUd</p>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
